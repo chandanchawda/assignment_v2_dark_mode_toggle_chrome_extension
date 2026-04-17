@@ -4,7 +4,7 @@ import json
 import os
 from google import genai
 
-client = genai.Client(api_key="AQ.Ab8RN6JHFXsWTazmNUA4lYkFZcaw4iWZo7n5mY8HipPRla5crQ")
+client = genai.Client(api_key="")
 
 PROMPT = """
 Generate a complete Chrome Extension (Manifest V3) called "Dark Mode Toggle" that injects CSS to flip any website to dark mode.
