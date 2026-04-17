@@ -1,0 +1,1 @@
+// Logic is handled via programmatic CSS injection in background.js

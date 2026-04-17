@@ -1,0 +1,32 @@
+html {
+  filter: invert(1) hue-rotate(180deg) !important;
+  background-color: #1a1a2e !important;
+}
+
+/* Re-invert media elements to look normal */
+img, 
+video, 
+canvas, 
+svg, 
+[style*="background-image"],
+[class*="thumbnail"],
+[class*="avatar"] {
+  filter: invert(1) hue-rotate(180deg) !important;
+}
+
+/* Ensure the background of the body is solid for the filter to work correctly */
+body {
+  background-color: #1a1a2e !important;
+}
+
+/* Fix for some inputs and code blocks that might look weird */
+input, textarea, code, pre {
+  filter: none !important;
+  background-color: #eeeeee !important;
+  color: #111 !important;
+}
+
+/* Handle iframe contents if allowed */
+iframe {
+  filter: invert(1) hue-rotate(180deg) !important;
+}
